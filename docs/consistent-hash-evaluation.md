@@ -149,7 +149,7 @@ This maintains the dual-hash architecture while replacing the hashmod function w
 
 ## References
 
-1. [Blog post with implementation details](https://blog.mickeyzzc.tech/posts/telemetry/stream-metrics-one/)
+1. [Blog post with implementation details](https://blog.mickeyzzc.top/posts/telemetry/stream-metrics-one/)
 2. [Jump Consistent Hash paper](http://arxiv.org/abs/1406.2294)
 3. [Original hashmod implementation](https://github.com/mickeyzzc/stream-metrics-route/blob/v0.1.2/pkg/common/relabel.go#L83)
 4. [Jump Consistent Hash implementation](https://github.com/mickeyzzc/stream-metrics-route/blob/main/pkg/common/relabel.go#L83)

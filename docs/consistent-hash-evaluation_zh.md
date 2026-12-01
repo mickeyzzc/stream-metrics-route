@@ -149,7 +149,7 @@ tmpch := common.JumpConsistentHash(uint64(hashnode), r.uplen)  // 节点选择
 
 ## 参考资料
 
-1. [带有实现细节的博客文章](https://blog.mickeyzzc.tech/posts/telemetry/stream-metrics-one/)
+1. [带有实现细节的博客文章](https://blog.mickeyzzc.top/posts/telemetry/stream-metrics-one/)
 2. [Jump Consistent Hash 论文](http://arxiv.org/abs/1406.2294)
 3. [原始 hashmod 实现](https://github.com/mickeyzzc/stream-metrics-route/blob/v0.1.2/pkg/common/relabel.go#L83)
 4. [Jump Consistent Hash 实现](https://github.com/mickeyzzc/stream-metrics-route/blob/main/pkg/common/relabel.go#L83)
